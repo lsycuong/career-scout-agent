@@ -1,0 +1,12 @@
+# Profile: AI Agent & Automation Engineer
+- Name: Le Sy Cuong
+- Location: Ho Chi Minh City, Vietnam (GMT+7, Remote)
+- Work Mode: Remote / Contract / Freelance / Bounty
+- Core Stack: Python, Node.js/TypeScript, OpenAI-compatible LLM APIs, Browser Automation (Playwright, browser-use), Web Scraping, RAG, Workflow Automation (n8n), API Integration
+- Capabilities:
+  - Build autonomous AI agents for lead gen, data extraction, form automation, customer support bots, and internal ops.
+  - Multi-channel data pipelines (RSS, APIs, headless browsers) with structured LLM classification & Telegram/Webhook alerts.
+- Links:
+  - GitHub: // FILL: https://github.com/<your-username>
+  - Portfolio: // FILL: https://your-portfolio.com
+- Target Roles: AI Automation Engineer, AI Agent Developer, Web Scraping / Data Pipeline Freelancer, n8n / Workflow Specialist.

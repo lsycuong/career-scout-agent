@@ -1,0 +1,60 @@
+llm:
+  model: "deepseek-v4-flash-0731"
+  temperature: 0.2
+  max_tokens: 900
+
+scoring:
+  min_score_to_draft: 3.5 # 1.0 - 5.0 scale
+  max_jobs_to_eval_per_run: 25
+
+filters:
+  exclude_keywords:
+    - "unpaid"
+    - "volunteer"
+    - "on-site only"
+    - "us citizen only"
+    - "security clearance"
+
+personas:
+  dev_fullstack:
+    profile_file: "profiles/dev_fullstack.md"
+    jobspy_queries:
+      - "Full Stack Engineer Remote"
+      - "NestJS Next.js Developer"
+    remoteok_tags: ["dev", "react", "node", "typescript"]
+    reddit_subs: ["forhire", "remotejs"]
+
+  design_uiux:
+    profile_file: "profiles/design_uiux.md"
+    jobspy_queries:
+      - "UI UX Designer Remote"
+      - "Product Designer Figma Remote"
+    remoteok_tags: ["design", "ui", "ux"]
+    reddit_subs: ["DesignJobs", "forhire"]
+
+  ai_automation:
+    profile_file: "profiles/ai_automation.md"
+    jobspy_queries:
+      - "AI Automation Engineer Remote"
+      - "Web Scraping Python Developer"
+    remoteok_tags: ["ai", "python", "automation"]
+    reddit_subs: ["forhire", "slavelabour"]
+
+sources:
+  jobspy:
+    enabled: true
+    sites: ["indeed", "linkedin"]
+    location: "Remote"
+    results_wanted: 10
+    hours_old: 72
+  remoteok:
+    enabled: true
+    limit: 20
+  weworkremotely:
+    enabled: true
+    feeds:
+      - "https://weworkremotely.com/categories/remote-programming-jobs.rss"
+      - "https://weworkremotely.com/categories/remote-design-jobs.rss"
+  reddit:
+    enabled: true
+    limit: 15
