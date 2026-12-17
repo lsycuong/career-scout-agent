@@ -1,0 +1,11 @@
+beautifulsoup4>=4.14.0
+browser-use>=1.0.0
+feedparser>=6.0.11
+httpx>=0.28.0
+openai>=2.0.0
+python-dotenv>=1.0.0
+python-jobspy>=1.5.0
+pyyaml>=6.0.2
+rich>=14.0.0
+starlette>=0.46.0
+uvicorn>=0.34.0

@@ -7,6 +7,7 @@
   - Build autonomous AI agents for lead gen, data extraction, form automation, customer support bots, and internal ops.
   - Multi-channel data pipelines (RSS, APIs, headless browsers) with structured LLM classification & Telegram/Webhook alerts.
 - Links:
-  - GitHub: // FILL: https://github.com/<your-username>
+  - GitHub: https://github.com/lsycuong
+  - Key Repos: https://github.com/lsycuong/career-scout-agent | https://github.com/lsycuong/36flow
   - Portfolio: // FILL: https://your-portfolio.com
 - Target Roles: AI Automation Engineer, AI Agent Developer, Web Scraping / Data Pipeline Freelancer, n8n / Workflow Specialist.

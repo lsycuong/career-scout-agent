@@ -8,7 +8,7 @@
 - **Location & Timezone:** Ho Chi Minh City, Vietnam (GMT+7, available for EU/US overlap)
 - **Availability:** Remote Full-time / Contract / Fixed-Price Projects / Technical Advisory
 - **Links:**
-  - GitHub: `// FILL: https://github.com/<username>`
+  - GitHub: `https://github.com/lsycuong`
   - LinkedIn: `// FILL: https://linkedin.com/in/<handle>`
   - Behance / Figma: `// FILL: https://behance.net/<handle>`
   - Email: `// FILL: <work-email>`
@@ -31,13 +31,13 @@
 - **Domain:** SaaS / FinTech / Backend & SDKs
 - **Summary:** Multi-tenant payment, licensing, and digital storefront infrastructure enabling merchants to launch custom subdomains, process checkouts via Whop webhooks, and integrate via typed SDKs.
 - **Tech Stack:** NestJS, Prisma, PostgreSQL, Redis, Next.js (Monorepo), Tailwind CSS, Framer Motion, Speakeasy OpenAPI SDKs (Python, Go, TypeScript, Ruby, C#), Docker.
-- **Proof / Links:** `// FILL: GitHub URL (fynpayments) + screenshots/architecture diagram`
+- **Proof / Links:** `https://github.com/lsycuong/solifyn-commerce` `// FILL: screenshots/architecture diagram`
 
 ### Project 02 — Aether Crown (`E:\Download\Rusted.Warfare.RTS\Aether`)
 - **Domain:** Game Development / C# / Shaders
 - **Summary:** Original RTS game project built on Godot 4.7 (.NET / C# 8.0) featuring custom shaders, modular C# gameplay architecture (`src/`), automated test suite (`tests/`), and original procedural audio (78 SFX + 11 music tracks).
 - **Tech Stack:** Godot 4.7 (.NET), C# 8.0, GLSL Shaders, Procedural Audio.
-- **Proof / Links:** `// FILL: GitHub URL + GitHub Releases playable build + gameplay GIF/video`
+- **Proof / Links:** `https://github.com/lsycuong/aether-crown` `// FILL: GitHub Releases playable build + gameplay GIF/video`
 
 ### Project 03 — Bolac Online (`htdocs_bolac`)
 - **Domain:** Multiplayer Game / Real-Time Server
@@ -49,19 +49,19 @@
 - **Domain:** Interactive Web / Game / UI
 - **Summary:** Vertical 9:16 real-time interactive game built for TikTok Live & OBS Browser Source, paired with a separate operator control panel (`/control`) and live leaderboard synced with stream comments, likes, and gifts.
 - **Tech Stack:** Node.js, WebSocket/Real-time events, HTML5 Canvas/CSS, 9:16 Responsive UI.
-- **Proof / Links:** `// FILL: GitHub URL + 30s screen recording`
+- **Proof / Links:** `https://github.com/lsycuong/streamcast-fishing` `// FILL: 30s screen recording`
 
 ### Project 05 — Multi-Persona Job Hunter & AI Agent (`htdocs_timviec`)
 - **Domain:** AI Agents / Automation / Tooling
 - **Summary:** Local autonomous job-discovery and application assistant that aggregates listings across JobSpy (LinkedIn/Indeed), RemoteOK, WeWorkRemotely, and Reddit into SQLite, classifies roles by persona and engagement type (short-term task, fixed-price project, retainer, hourly, bounty), drafts tailored proposals via OpenAI-compatible LLMs, and pre-fills forms via `browser-use` with human-in-the-loop submit gating.
 - **Tech Stack:** Python (`uv`), `python-jobspy`, `browser-use`, Starlette, SQLite, OpenAI-compatible APIs, Tailwind CSS.
-- **Proof / Links:** `// FILL: GitHub URL + dashboard screenshot`
+- **Proof / Links:** `https://github.com/lsycuong/career-scout-agent` `// FILL: dashboard screenshot`
 
 ### Project 06 — Autonomous Campaign & Content Agent (`36flow` custom fork)
 - **Domain:** AI Automation / Full-Stack / MCP
 - **Summary:** Customized multi-channel AI marketing & campaign orchestration platform built on top of open-source `yikart/AiToEarn` (MIT), extending autonomous campaign planning, brand context pipelines, and unified MCP server integration across NestJS microservices and Next.js.
 - **Tech Stack:** NestJS, Next.js, TypeScript, MCP (Model Context Protocol), Redis, MongoDB, Docker.
-- **Proof / Links:** `// FILL: GitHub URL (with explicit MIT attribution to upstream)`
+- **Proof / Links:** `https://github.com/lsycuong/36flow` (with explicit MIT attribution to upstream)
 
 ### Project 07 — Editorial Tech & Studio Web System (`htdocs_vulcan`)
 - **Domain:** UI/UX Design / Frontend Engineering

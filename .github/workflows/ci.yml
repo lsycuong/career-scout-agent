@@ -1,0 +1,22 @@
+﻿name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile Python Modules
+        run: python -m compileall -q hunter run_hunter.py web_ui.py
+      - name: Validate YAML & Config
+        run: |
+          pip install pyyaml
+          python -c "import yaml; yaml.safe_load(open('config.yaml', encoding='utf-8'))"
