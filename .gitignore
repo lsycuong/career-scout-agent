@@ -2,7 +2,9 @@
 .venv/
 repos/
 data/
+profio/
 __pycache__/
 *.db
 *.sqlite
 *.log
+*.code-workspace
