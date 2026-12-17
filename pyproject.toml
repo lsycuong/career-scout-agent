@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Multi-persona autonomous AI job discovery, classification, and browser-use pre-fill agent"
 readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = { text = "Proprietary - See LICENSE" }
 authors = [{ name = "Le Sy Cuong" }]
 dependencies = [
   "beautifulsoup4>=4.14.0",

@@ -61,4 +61,4 @@ Run the local checks matching `.github/workflows/ci.yml`:
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Source-available for viewing and evaluation only. Modification, redistribution, or commercial use requires prior written permission from [Le Sy Cuong](mailto:lesycuong0167@gmail.com) — see [LICENSE](LICENSE).
